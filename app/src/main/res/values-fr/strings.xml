@@ -111,7 +111,7 @@
     <string name="about_author_cri">Christian König et des contributeurs.</string>
     <string name="about_affiliation">En coopération avec</string>
     <string name="privacy_friendly">Cette application appartient à la collection \"Privacy Friendly Apps\" développée par la Technische Universität Darmstadt. Le code source est distribué sous la licence Apache, Version 2.0. Droits d\'auteur des images : TU Darmstadt et Google Inc.</string>
-    <string name="more_info">Pour plus d\'informations :</string>
+    <string name="more_info">Plus d\'informations :</string>
     <!-- ### DRAWER ###-->
     <string name="action_help">Aide</string>
     <string name="action_about">À propos</string>
@@ -154,7 +154,7 @@
     <!-- ### WELCOME DIALOG ### -->
     <string name="welcome_text">Cette application vous permet de créer et de gérer des listes de courses. Vous pouvez associer à ces listes des priorités, des dates limites, des rappels et plus encore.
     </string>
-    <string name="welcome">Bienvenu</string>
+    <string name="welcome">Bienvenue</string>
     <string name="okay">Ok</string>
     <string name="viewhelp">Afficher l\'aide</string>
     <string name="next">Suivant</string>
