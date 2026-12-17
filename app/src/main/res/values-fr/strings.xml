@@ -109,7 +109,7 @@
     <string name="about_developper">Auteurs :</string>
     <string name="about_author_greb">Grebiel José Ifill Brito</string>
     <string name="about_author_cri">Christian König et des contributeurs.</string>
-    <string name="about_affiliation">En collaboration avec</string>
+    <string name="about_affiliation">En coopération avec</string>
     <string name="privacy_friendly">Cette application appartient à la collection \"Privacy Friendly Apps\" développée par la Technische Universität Darmstadt. Le code source est distribué sous la licence Apache, Version 2.0. Droits d\'auteur des images : TU Darmstadt et Google Inc.</string>
     <string name="more_info">Plus d\'informations :</string>
     <!-- ### DRAWER ###-->
@@ -161,7 +161,7 @@
     <string name="skip">Ignorer</string>
     <!--### HELP ###-->
     <string name="help">Aide</string>
-    <string name="help_overview_heading">Vue d\'ensemble</string>
+    <string name="help_overview_heading">Aperçu</string>
     <string name="help_intro1">Bienvenue sur la page d\'aide de Privacy Friendly Shopping List (la liste de course respectueuse de la vie privée). Cette application vous permet non seulement de créer et de gérer des listes de courses,
          mais aussi de leur associer des priorités, des dates limites, des rappels ou encore des commentaires.
     </string>
@@ -242,7 +242,7 @@
     <string name="help_camera_permission_description">Cette permission est nécessaire afin de pouvoir prendre une photo et l\'ajouter à la fiche d\'un produit. Si la permission est refusée, cette fonctionnalité-ci ne pourra pas être utilisée, mais cela
         n\'affectera pas les autres fonctionnalités.
     </string>
-    <string name="help_permissions_heading">Permissions</string>
+    <string name="help_permissions_heading">Autorisations</string>
     <string name="help_permissions_description">Aucune autre permission requise.</string>
     <!-- Product Dialog -->
     <string name="product_name">Nom du produit</string>
