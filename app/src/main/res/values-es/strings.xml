@@ -100,7 +100,7 @@
     <string name="sort_by_price">Precio</string>
     <string name="sort_by_category">Categoría</string>
     <!-- ### DELETE ### -->
-    <string name="delete_confirmation_title">Eliminar</string>
+    <string name="delete_confirmation_title">Confirmación de eliminación</string>
     <string name="delete_foto_confirmation">¿Deseas eliminar la imagen seleccionada (%1$s)? ¡Esta operación no se puede deshacer!</string>
     <!-- ### DELETE SHOPPING LISTS ### -->
     <string name="delete_lists_confirmation">¿Deseas eliminar todas las listas seleccionadas? ¡Esta operación no se puede deshacer!</string>
@@ -128,10 +128,10 @@
     <!-- ### DRAWER ###-->
     <string name="action_help">Ayuda</string>
     <string name="action_about">Acerca de</string>
-    <string name="action_settings">Configuración</string>
+    <string name="action_settings">Ajustes</string>
     <string name="action_main">Inicio</string>
-    <string name="navigation_drawer_open">Abrir navigation drawer</string>
-    <string name="navigation_drawer_close">Cerrar navigation drawer</string>
+    <string name="navigation_drawer_open">Abrir panel de navegación</string>
+    <string name="navigation_drawer_close">Cerrar panel de navegación</string>
     <!-- ### SETTINGS ### -->
     <string name="pref_header_general">General</string>
     <string name="title_activity_settings">Configuración</string>
@@ -178,9 +178,9 @@
     <string name="welcome_text">Esta app te permite crear y administrar listas de compras. Además es posible asignar prioridad a listas, fijar fechas topes, recordatorios y más.
     </string>
     <string name="welcome">Bienvenido</string>
-    <string name="okay">Ok</string>
-    <string name="viewhelp">Ayuda</string>
-    <string name="skip">Omitir</string>
+    <string name="okay">Aceptar</string>
+    <string name="viewhelp">Ver ayuda</string>
+    <string name="skip">Saltar</string>
     <string name="next">Siguiente</string>
     <!--### HELP ###-->
     <string name="help">Ayuda</string>
